@@ -23,33 +23,6 @@ public class CommandLineListener {
             try {
                 CommandEnum commandEnum = CommandEnum.valueOf(cmd.toUpperCase());
                 switch (commandEnum) {
-                    case HISTUDENT:
-                        commandController.hiStudent();
-                        break;
-
-                    case EXIT:
-                        scanner.close();
-                        return;
-
-                    case SOLVE:
-                        commandController.squareEquationSolver();
-                        break;
-
-                    case MAXOF3:
-                        commandController.maxOfThree();
-                        break;
-
-                    case HELP:
-                        commandController.help();
-                        break;
-
-                    case CALCULATOR:
-                        commandController.primitiveCalculator();
-                        break;
-
-                    case CANYOUVOTE:
-                        commandController.canYouVote();
-                        break;
 
                     case STUDYPLANNER:
                         studyTracker.run();
